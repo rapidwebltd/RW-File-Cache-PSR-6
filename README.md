@@ -12,3 +12,4 @@ You can install this package easily via Composer. Just run the following command
 ```
 composer require rapidwebltd/rw-file-cache-psr-6
 ```
+> **Archived package:** This adapter has moved to [`jord-jd/do-file-cache-psr-6`](https://github.com/Jord-JD/DO-File-Cache-PSR-6), which supports current PSR Cache interfaces and PHP versions. Install `jord-jd/do-file-cache-psr-6` for the maintained package.
